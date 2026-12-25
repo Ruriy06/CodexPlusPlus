@@ -1,0 +1,36 @@
+{
+  "models": [
+    {
+      "slug": "gpt-6.2-sol",
+      "service_tiers": [
+        {
+          "id": "priority",
+          "name": "Fast",
+          "description": "2x speed, increased usage"
+        },
+        {
+          "id": "ultrafast",
+          "name": "Ultrafast",
+          "description": "The fastest available responses for latency-sensitive work"
+        }
+      ],
+      "additional_speed_tiers": [
+        "fast",
+        "ultrafast"
+      ]
+    },
+    {
+      "slug": "gpt-6.3-astra",
+      "service_tiers": [
+        {
+          "id": "priority",
+          "name": "Fast",
+          "description": "2x speed, increased usage"
+        }
+      ],
+      "additional_speed_tiers": [
+        "fast"
+      ]
+    }
+  ]
+}
